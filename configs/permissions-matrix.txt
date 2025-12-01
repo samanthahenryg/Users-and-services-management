@@ -1,0 +1,2 @@
+/shared/projects  → owned by root:developers (770)
+/shared/testing   → owned by root:testers (775)

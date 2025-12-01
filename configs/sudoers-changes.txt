@@ -1,0 +1,2 @@
+# developers can restart apache2/nginx without password
+%developers ALL=(ALL) NOPASSWD: /bin/systemctl restart apache2, /bin/systemctl restart nginx

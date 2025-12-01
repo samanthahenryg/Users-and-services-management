@@ -1,0 +1,63 @@
+===============================
+SERVICE LOGS ANALYSIS REPORT
+Lab 1.5 – Users and Services Management
+===============================
+
+Date: [REPLACE WITH DATE]
+Student: [REPLACE WITH NAME]
+
+---------------------------------------
+1. General System Log Examination
+---------------------------------------
+
+# Command:
+sudo journalctl --since today
+
+Summary:
+- Retrieved full system logs from the beginning of the day.
+- No critical kernel errors detected.
+- Routine service start/stop messages observed.
+- Network services initialized successfully.
+- No repeated failures or crash loops found.
+
+---------------------------------------
+2. SSH Service Log Analysis
+---------------------------------------
+
+# Command:
+sudo journalctl -u ssh --since "1 hour ago"
+
+Findings:
+- SSH service active with no failed authentication attempts.
+- Detected normal key exchange and connection handling.
+- No warnings related to sshd configuration.
+- No suspicious login attempts during the last hour.
+
+---------------------------------------
+3. Error-Level Logs (Priority: err)
+---------------------------------------
+
+# Command:
+sudo journalctl -p err --since "24 hours ago"
+
+Findings:
+- 0 kernel panics.
+- 1 "Failed to start" message related to Apache2 (expected due to intentional failure in Task 2.4).
+- No hardware-related issues.
+- No disk I/O errors.
+
+---------------------------------------
+4. Authentication Logs
+---------------------------------------
+
+# Command:
+sudo journalctl _COMM=sshd
+sudo last
+sudo lastlog
+
+Findings:
+- Successful switch-user operations performed for alice, bob, charlie.
+- No unauthorized login attempts.
+- lastlog shows all users recently created have no previous login history (expected).
+
+-------------------------

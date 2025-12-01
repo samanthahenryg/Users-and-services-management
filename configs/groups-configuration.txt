@@ -1,0 +1,4 @@
+developers: alice, bob
+testers: charlie
+administrators: alice
+sudo: alice

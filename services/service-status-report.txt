@@ -1,0 +1,4 @@
+apache2: active (running)
+ssh: active (running)
+cron: active (running)
+simple-service: active (running)

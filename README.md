@@ -1,7 +1,6 @@
 # Lab 1.5: Users and Services Management
 
-**Student:** [Your Name]  
-**Date:** [Completion Date]  
+**Student:** Samantha Henry  
 **Course:** Operating Systems  
 
 ## Executive Summary
